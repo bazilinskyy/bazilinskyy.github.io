@@ -5,8 +5,8 @@
     "description": "Coupled simulator for research on driver-pedestrian interactions made in Unity3D.",
     "language": "C#",
     "stars": 46,
-    "forks": 35,
-    "pushed": "2026-11-28"
+    "forks": 37,
+    "pushed": "2026-11-29"
   },
   {
     "name": "crowd-dataset/crowd",
@@ -15,7 +15,7 @@
     "language": "PostScript",
     "stars": 14,
     "forks": 4,
-    "pushed": "2026-11-28"
+    "pushed": "2026-11-29"
   },
   {
     "name": "multiped",
@@ -24,7 +24,7 @@
     "language": "HTML",
     "stars": 3,
     "forks": 3,
-    "pushed": "2026-09-25"
+    "pushed": "2026-11-28"
   },
   {
     "name": "coupled-carla",
@@ -33,7 +33,7 @@
     "language": "Python",
     "stars": 1,
     "forks": 1,
-    "pushed": "2026-11-28"
+    "pushed": "2026-11-29"
   },
   {
     "name": "trust-crowdsourced",
