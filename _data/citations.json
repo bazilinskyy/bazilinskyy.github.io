@@ -32,7 +32,7 @@
     "openalex": "W1198252587"
   },
   "bazilinskyy2015international": {
-    "count": 129,
+    "count": 128,
     "openalex": "W3121799177"
   },
   "bazilinskyy2016blind": {
@@ -60,7 +60,7 @@
     "openalex": "W2907835984"
   },
   "bazilinskyy2018crowdsourced": {
-    "count": 25,
+    "count": 27,
     "openalex": "W2883965713"
   },
   "bazilinskyy2018take": {
@@ -72,7 +72,7 @@
     "openalex": "W2987357205"
   },
   "bazilinskyy2019survey": {
-    "count": 252,
+    "count": 250,
     "openalex": "W2989183161"
   },
   "bazilinskyy2019when": {
@@ -80,7 +80,7 @@
     "openalex": "W2945742052"
   },
   "bazilinskyy2020external": {
-    "count": 57,
+    "count": 58,
     "openalex": "W3111667030"
   },
   "bazilinskyy2020risk": {
@@ -92,7 +92,7 @@
     "openalex": "W3163930758"
   },
   "bazilinskyy2021should": {
-    "count": 98,
+    "count": 99,
     "openalex": "W3162289979"
   },
   "bazilinskyy2021visual": {
@@ -100,7 +100,7 @@
     "openalex": "W3176318646"
   },
   "bazilinskyy2022blinded": {
-    "count": 23,
+    "count": 24,
     "openalex": "W4304163290"
   },
   "bazilinskyy2022crowdsourced": {
@@ -108,11 +108,11 @@
     "openalex": "W4285197006"
   },
   "bazilinskyy2022get": {
-    "count": 28,
+    "count": 29,
     "openalex": "W4296306248"
   },
   "bazilinskyy2023exterior": {
-    "count": 16,
+    "count": 19,
     "openalex": "W4387427268"
   },
   "bazilinskyy2024always": {
@@ -196,7 +196,7 @@
     "openalex": "W3196141998"
   },
   "onkhar2022effect": {
-    "count": 61,
+    "count": 62,
     "openalex": "W4200107008"
   },
   "oudshoorn2021bio": {
@@ -204,7 +204,7 @@
     "openalex": "W3157482793"
   },
   "peng2025measuring": {
-    "count": 4,
+    "count": 7,
     "openalex": "W4415000289"
   },
   "peng2026experts": {
@@ -212,7 +212,7 @@
     "openalex": "W7213590440"
   },
   "petermeijer2017take": {
-    "count": 302,
+    "count": 304,
     "openalex": "W2596596865"
   },
   "sapienza2025enhancing": {

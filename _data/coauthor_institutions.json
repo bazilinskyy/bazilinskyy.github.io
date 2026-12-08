@@ -5,7 +5,7 @@
     "country": "The Netherlands",
     "lat": 52.007,
     "lon": 4.356,
-    "works": 42,
+    "works": 45,
     "people": [
       {
         "name": "Amir Al Jawahiri",
@@ -223,7 +223,7 @@
     "country": "The Netherlands",
     "lat": 51.441,
     "lon": 5.478,
-    "works": 28,
+    "works": 30,
     "people": [
       {
         "name": "Christian P. Janssen",
@@ -262,6 +262,10 @@
         "url": "https://research.tue.nl/en/persons/marieke-h-martens"
       },
       {
+        "name": "Md  Shadab Alam",
+        "url": "https://openalex.org/A5166495923"
+      },
+      {
         "name": "Mervyn Franssen",
         "url": "https://research.tue.nl/en/persons/31fd01df-21fd-4cdc-b4bd-2699fc303349"
       },
@@ -280,10 +284,6 @@
       {
         "name": "Shadab Alam",
         "url": "https://research.tue.nl/en/persons/aae77095-d6fa-464d-9857-437c20ae4590"
-      },
-      {
-        "name": "Shiva Nischal Lingam",
-        "url": "https://orcid.org/0000-0002-9173-3642"
       },
       {
         "name": "Wessel Verstelle",
@@ -415,7 +415,7 @@
     "country": "United Kingdom",
     "lat": 53.796,
     "lon": -1.548,
-    "works": 4,
+    "works": 5,
     "people": [
       {
         "name": "Aravinda Ramakrishnan Srinivasan",
@@ -432,6 +432,70 @@
       {
         "name": "Natasha Merat",
         "url": "https://orcid.org/0000-0003-4140-9948"
+      }
+    ]
+  },
+  {
+    "name": "Loughborough University",
+    "city": "Loughborough",
+    "country": "United Kingdom",
+    "lat": 52.767,
+    "lon": -1.2,
+    "works": 3,
+    "people": [
+      {
+        "name": "Chen Peng",
+        "url": "https://orcid.org/0000-0001-7285-3123"
+      }
+    ]
+  },
+  {
+    "name": "Queensland University of Technology",
+    "city": "Brisbane",
+    "country": "Australia",
+    "lat": -27.468,
+    "lon": 153.028,
+    "works": 3,
+    "people": [
+      {
+        "name": "Yueteng Yu",
+        "url": "https://orcid.org/0009-0001-3213-3276"
+      }
+    ]
+  },
+  {
+    "name": "Technische Hochschule Ingolstadt",
+    "city": "Ingolstadt",
+    "country": "Germany",
+    "lat": 48.765,
+    "lon": 11.424,
+    "works": 3,
+    "people": [
+      {
+        "name": "Andreas Riener",
+        "url": "https://orcid.org/0000-0002-9174-8895"
+      },
+      {
+        "name": "Ignacio Álvarez",
+        "url": "https://orcid.org/0000-0002-2788-3523"
+      }
+    ]
+  },
+  {
+    "name": "University of Salzburg",
+    "city": "Salzburg",
+    "country": "Austria",
+    "lat": 47.799,
+    "lon": 13.044,
+    "works": 3,
+    "people": [
+      {
+        "name": "Alexander Meschtscherjakov",
+        "url": "https://meschtscherjakov.wordpress.com/"
+      },
+      {
+        "name": "Sandra Trösterer",
+        "url": "https://openalex.org/A5025566925"
       }
     ]
   },
@@ -480,6 +544,24 @@
     ]
   },
   {
+    "name": "Honda Research Institute, USA",
+    "city": "San Jose",
+    "country": "United States",
+    "lat": 37.339,
+    "lon": -121.895,
+    "works": 2,
+    "people": [
+      {
+        "name": "Akash  Kumar",
+        "url": "https://openalex.org/A5166250916"
+      },
+      {
+        "name": "Kumar Akash",
+        "url": "https://kakash-hri.github.io/"
+      }
+    ]
+  },
+  {
     "name": "Johannes Kepler University of Linz",
     "city": "Linz",
     "country": "Austria",
@@ -512,30 +594,20 @@
     ]
   },
   {
-    "name": "Loughborough University",
-    "city": "Loughborough",
-    "country": "United Kingdom",
-    "lat": 52.767,
-    "lon": -1.2,
+    "name": "Netherlands Aerospace Centre",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": 52.374,
+    "lon": 4.89,
     "works": 2,
     "people": [
       {
-        "name": "Chen Peng",
-        "url": "https://orcid.org/0000-0001-7285-3123"
-      }
-    ]
-  },
-  {
-    "name": "Queensland University of Technology",
-    "city": "Brisbane",
-    "country": "Australia",
-    "lat": -27.468,
-    "lon": 153.028,
-    "works": 2,
-    "people": [
+        "name": "Sebastiaan Martinus Petermeijer",
+        "url": "https://orcid.org/0000-0002-8961-2884"
+      },
       {
-        "name": "Yueteng Yu",
-        "url": "https://orcid.org/0009-0001-3213-3276"
+        "name": "Shiva Nischal Lingam",
+        "url": "https://orcid.org/0000-0002-9173-3642"
       }
     ]
   },
@@ -596,38 +668,24 @@
     ]
   },
   {
-    "name": "Technische Hochschule Ingolstadt",
-    "city": "Ingolstadt",
-    "country": "Germany",
-    "lat": 48.765,
-    "lon": 11.424,
+    "name": "University of Ljubljana",
+    "city": "Ljubljana",
+    "country": "Slovenia",
+    "lat": 46.051,
+    "lon": 14.505,
     "works": 2,
     "people": [
       {
-        "name": "Andreas Riener",
-        "url": "https://orcid.org/0000-0002-9174-8895"
+        "name": "Jaka Sodnik",
+        "url": "http://scholar.google.si/citations?user=Q_pCAxwAAAAJ&hl=en"
       },
       {
-        "name": "Ignacio Álvarez",
-        "url": "https://orcid.org/0000-0002-2788-3523"
-      }
-    ]
-  },
-  {
-    "name": "University of Salzburg",
-    "city": "Salzburg",
-    "country": "Austria",
-    "lat": 47.799,
-    "lon": 13.044,
-    "works": 2,
-    "people": [
-      {
-        "name": "Alexander Meschtscherjakov",
-        "url": "https://meschtscherjakov.wordpress.com/"
+        "name": "Kristina Stojmenova",
+        "url": "https://orcid.org/0000-0001-6584-7147"
       },
       {
-        "name": "Sandra Trösterer",
-        "url": "https://openalex.org/A5025566925"
+        "name": "Kristina Stojmenova Pečečnik",
+        "url": "https://openalex.org/A5161450632"
       }
     ]
   },
@@ -650,6 +708,20 @@
     ]
   },
   {
+    "name": "Virtual Vehicle Research GmbH (Austria)",
+    "city": "Graz",
+    "country": "Austria",
+    "lat": 47.067,
+    "lon": 15.45,
+    "works": 2,
+    "people": [
+      {
+        "name": "Paolo Pretto",
+        "url": "https://orcid.org/0000-0003-3922-3108"
+      }
+    ]
+  },
+  {
     "name": "Adolphe Merkle Institute",
     "city": "Fribourg",
     "country": "Switzerland",
@@ -660,20 +732,6 @@
       {
         "name": "Ullrich Steiner",
         "url": "http://ami.swiss/physics"
-      }
-    ]
-  },
-  {
-    "name": "Amazon (United States)",
-    "city": "Seattle",
-    "country": "United States",
-    "lat": 47.606,
-    "lon": -122.332,
-    "works": 1,
-    "people": [
-      {
-        "name": "Sagar Hitendra Parmar",
-        "url": "https://orcid.org/0009-0008-1326-6525"
       }
     ]
   },
@@ -728,6 +786,20 @@
     ]
   },
   {
+    "name": "Consiglio Nazionale delle Ricerche - Istituto di Ricerca sugli Ecosistemi Terrestri",
+    "city": "Porano",
+    "country": "Italy",
+    "lat": 42.681,
+    "lon": 12.103,
+    "works": 1,
+    "people": [
+      {
+        "name": "Isabel Nogués",
+        "url": "https://orcid.org/0000-0002-7475-2411"
+      }
+    ]
+  },
+  {
     "name": "Dr. B.C. Roy Engineering College",
     "city": "Durgapur",
     "country": "India",
@@ -756,20 +828,6 @@
       {
         "name": "Thomas M. Gable",
         "url": "https://orcid.org/0000-0002-3033-3565"
-      }
-    ]
-  },
-  {
-    "name": "Honda Research Institute, USA",
-    "city": "San Jose",
-    "country": "United States",
-    "lat": 37.339,
-    "lon": -121.895,
-    "works": 1,
-    "people": [
-      {
-        "name": "Kumar Akash",
-        "url": "https://kakash-hri.github.io/"
       }
     ]
   },
@@ -886,24 +944,6 @@
       {
         "name": "Olena Bazilinska",
         "url": "https://openalex.org/A5132793892"
-      }
-    ]
-  },
-  {
-    "name": "Netherlands Aerospace Centre",
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "lat": 52.374,
-    "lon": 4.89,
-    "works": 1,
-    "people": [
-      {
-        "name": "Sebastiaan Martinus Petermeijer",
-        "url": "https://orcid.org/0000-0002-8961-2884"
-      },
-      {
-        "name": "Shiva Nischal Lingam",
-        "url": "https://orcid.org/0000-0002-9173-3642"
       }
     ]
   },
@@ -1098,24 +1138,6 @@
     ]
   },
   {
-    "name": "University of Ljubljana",
-    "city": "Ljubljana",
-    "country": "Slovenia",
-    "lat": 46.051,
-    "lon": 14.505,
-    "works": 1,
-    "people": [
-      {
-        "name": "Jaka Sodnik",
-        "url": "http://scholar.google.si/citations?user=Q_pCAxwAAAAJ&hl=en"
-      },
-      {
-        "name": "Kristina Stojmenova",
-        "url": "https://orcid.org/0000-0001-6584-7147"
-      }
-    ]
-  },
-  {
     "name": "University of Music and Performing Arts Graz",
     "city": "Graz",
     "country": "Austria",
@@ -1246,20 +1268,6 @@
       {
         "name": "Christian P. Janssen",
         "url": "http://www.cpjanssen.nl"
-      }
-    ]
-  },
-  {
-    "name": "Virtual Vehicle Research GmbH (Austria)",
-    "city": "Graz",
-    "country": "Austria",
-    "lat": 47.067,
-    "lon": 15.45,
-    "works": 1,
-    "people": [
-      {
-        "name": "Paolo Pretto",
-        "url": "https://orcid.org/0000-0003-3922-3108"
       }
     ]
   },
