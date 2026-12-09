@@ -490,6 +490,18 @@
     ]
   },
   {
+    "place": "Utrecht, The Netherlands",
+    "lat": 52.0842,
+    "lon": 5.0988,
+    "talks": [
+      {
+        "title": "4TU.ResearchData Community Day 2026",
+        "kind": "Invited talk",
+        "year": 2026
+      }
+    ]
+  },
+  {
     "place": "Vienna, Austria",
     "lat": 48.2084,
     "lon": 16.3725,
