@@ -28,7 +28,7 @@
     "openalex": "W7165054989"
   },
   "bazilinskyy2015auditory": {
-    "count": 101,
+    "count": 106,
     "openalex": "W1198252587"
   },
   "bazilinskyy2015international": {
@@ -36,7 +36,7 @@
     "openalex": "W3121799177"
   },
   "bazilinskyy2016blind": {
-    "count": 14,
+    "count": 13,
     "openalex": "W2551704751"
   },
   "bazilinskyy2016object": {
@@ -52,7 +52,7 @@
     "openalex": "W2617052221"
   },
   "bazilinskyy2017blind": {
-    "count": 6,
+    "count": 5,
     "openalex": "W2696710685"
   },
   "bazilinskyy2018auditoryinterface": {
@@ -64,11 +64,11 @@
     "openalex": "W2883965713"
   },
   "bazilinskyy2018take": {
-    "count": 226,
+    "count": 224,
     "openalex": "W2799397126"
   },
   "bazilinskyy2019continuous": {
-    "count": 12,
+    "count": 11,
     "openalex": "W2987357205"
   },
   "bazilinskyy2019survey": {
@@ -76,23 +76,23 @@
     "openalex": "W2989183161"
   },
   "bazilinskyy2019when": {
-    "count": 42,
+    "count": 41,
     "openalex": "W2945742052"
   },
   "bazilinskyy2020external": {
-    "count": 59,
+    "count": 62,
     "openalex": "W3111667030"
   },
   "bazilinskyy2020risk": {
-    "count": 24,
+    "count": 25,
     "openalex": "W3025585028"
   },
   "bazilinskyy2021driving": {
-    "count": 33,
+    "count": 32,
     "openalex": "W3163930758"
   },
   "bazilinskyy2021should": {
-    "count": 99,
+    "count": 100,
     "openalex": "W3162289979"
   },
   "bazilinskyy2021visual": {
@@ -132,7 +132,7 @@
     "openalex": "W4414786773"
   },
   "dewinter2021pedestrians": {
-    "count": 50,
+    "count": 51,
     "openalex": "W3112540180"
   },
   "dewinter2023predicting": {
@@ -160,7 +160,7 @@
     "openalex": "W4386691549"
   },
   "ebel2024changing": {
-    "count": 25,
+    "count": 22,
     "openalex": "W4402433400"
   },
   "ferreira2025vibe": {

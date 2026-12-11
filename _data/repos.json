@@ -6,16 +6,16 @@
     "language": "C#",
     "stars": 46,
     "forks": 37,
-    "pushed": "2026-12-10"
+    "pushed": "2026-12-11"
   },
   {
     "name": "crowd-dataset/crowd",
     "url": "https://github.com/crowd-dataset/crowd",
     "description": "This repository contains code that extracts YouTube videos based on a mapping.csv file and performs object detection using YOLOv11. The primary objective of this work is to evaluate pedestrian behaviour in a cross-country or cross-cultural context using freely available YouTube videos.",
     "language": "PostScript",
-    "stars": 15,
+    "stars": 16,
     "forks": 4,
-    "pushed": "2026-12-10"
+    "pushed": "2026-12-11"
   },
   {
     "name": "multiped",
@@ -33,7 +33,7 @@
     "language": "Python",
     "stars": 1,
     "forks": 0,
-    "pushed": "2026-12-10"
+    "pushed": "2026-12-11"
   },
   {
     "name": "trust-crowdsourced",

@@ -5,7 +5,7 @@
     "country": "The Netherlands",
     "lat": 52.007,
     "lon": 4.356,
-    "works": 46,
+    "works": 44,
     "people": [
       {
         "name": "Amir Al Jawahiri",
@@ -260,10 +260,6 @@
       {
         "name": "Marieke H. Martens",
         "url": "https://research.tue.nl/en/persons/marieke-h-martens"
-      },
-      {
-        "name": "Md  Shadab Alam",
-        "url": "https://openalex.org/A5166495923"
       },
       {
         "name": "Mervyn Franssen",
@@ -552,7 +548,7 @@
     "works": 2,
     "people": [
       {
-        "name": "Akash  Kumar",
+        "name": "Akash Kumar",
         "url": "https://openalex.org/A5166250916"
       },
       {
