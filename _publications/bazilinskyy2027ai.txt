@@ -1,0 +1,7 @@
+@inproceedings{bazilinskyy2027ai,
+  title={Do AI Models Understand Local Pedestrian Behaviour? A Global Comparison of Crossing Events in Generated and Real Dashcam Videos},
+  author={Bazilinskyy, Pavlo and Ahmed, Tanvir and Alam, Md Shadab and Zhang, Linghan and Wang, Zi},
+  booktitle={Human Interaction and Emerging Technologies (IHIET-AI 2027): Artificial Intelligence and Future Applications},
+  address={Palma de Mallorca, Spain},
+  year={2027}
+}
