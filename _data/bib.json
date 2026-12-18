@@ -62,7 +62,9 @@
    "Dou, Fei",
    "Bazilinskyy, Pavlo"
   ],
-  "type": "techreport"
+  "journal": "Traffic Injury Prevention",
+  "publisher": "Taylor & Francis",
+  "type": "article"
  },
  "alam2026exploring": {
   "authors": [
@@ -627,6 +629,17 @@
   "pages": "108592",
   "type": "article",
   "volume": "234"
+ },
+ "bazilinskyy2027ai": {
+  "authors": [
+   "Bazilinskyy, Pavlo",
+   "Ahmed, Tanvir",
+   "Alam, Md Shadab",
+   "Zhang, Linghan",
+   "Wang, Zi"
+  ],
+  "booktitle": "Human Interaction and Emerging Technologies (IHIET-AI 2027): Artificial Intelligence and Future Applications",
+  "type": "inproceedings"
  },
  "dewinter2021pedestrians": {
   "authors": [
