@@ -1,0 +1,5 @@
+@techreport{alam2026road,
+  title={Road user behaviour across cultures: A scoping review of half a century of research and what it means for automated vehicles},
+  author={Alam, Md Shadab and Bazilinskyy, Pavlo},
+  year={2026}
+}
