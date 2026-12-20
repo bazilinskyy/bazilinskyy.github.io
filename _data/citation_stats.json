@@ -1,5 +1,5 @@
 {
-  "total": 2166,
+  "total": 2184,
   "h_index": 24,
   "i10_index": 36,
   "openalex": "A5068886540",
@@ -34,23 +34,23 @@
     },
     {
       "year": 2022,
-      "count": 226
+      "count": 228
     },
     {
       "year": 2023,
-      "count": 252
+      "count": 254
     },
     {
       "year": 2024,
-      "count": 297
+      "count": 300
     },
     {
       "year": 2025,
-      "count": 404
+      "count": 409
     },
     {
       "year": 2026,
-      "count": 403
+      "count": 409
     }
   ]
 }
