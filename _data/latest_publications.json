@@ -1,5 +1,13 @@
 [
   {
+    "name": "alam2026road",
+    "title": "Road user behaviour across cultures: A scoping review of half a century of research and what it means for automated vehicles",
+    "image": "alam2026road.jpg",
+    "venue": "Submitted for publication",
+    "year": "2026",
+    "added": "2026-12-20"
+  },
+  {
     "name": "bazilinskyy2027ai",
     "title": "Do AI Models Understand Local Pedestrian Behaviour? A Global Comparison of Crossing Events in Generated and Real Dashcam Videos",
     "image": "bazilinskyy2027ai.jpg",
@@ -14,13 +22,5 @@
     "venue": "Journal of Urban Mobility",
     "year": "2026",
     "added": "2026-11-21"
-  },
-  {
-    "name": "alam2027pedestrians",
-    "title": "What Pedestrians Lack Around the World: Auditing Street Infrastructure in Dashcam Video from 75 Cities with Vision-Language Models",
-    "image": "alam2027pedestrians.jpg",
-    "venue": "IHIET-AI",
-    "year": "2027",
-    "added": "2026-11-12"
   }
 ]

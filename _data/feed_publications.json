@@ -1,5 +1,9 @@
 [
   {
+    "name": "alam2026road",
+    "added": "2026-12-20"
+  },
+  {
     "name": "bazilinskyy2027ai",
     "added": "2026-12-18"
   },
@@ -114,9 +118,5 @@
   {
     "name": "alam2026understanding",
     "added": "2025-12-13"
-  },
-  {
-    "name": "dong2025encountering",
-    "added": "2025-12-12"
   }
 ]

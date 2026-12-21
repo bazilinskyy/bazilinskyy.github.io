@@ -114,6 +114,13 @@
   "booktitle": "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
   "type": "inproceedings"
  },
+ "alam2026road": {
+  "authors": [
+   "Alam, Md Shadab",
+   "Bazilinskyy, Pavlo"
+  ],
+  "type": "techreport"
+ },
  "alam2026survey": {
   "authors": [
    "Alam, Md Shadab",
