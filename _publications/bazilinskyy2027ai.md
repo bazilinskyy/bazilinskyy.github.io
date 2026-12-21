@@ -1,6 +1,6 @@
 ---
 layout: publication
-title: "Do AI Models Understand Local Pedestrian Behaviour? A Global Comparison of Crossing Events in Generated and Real Dashcam Videos"
+title: "Do AI models understand local pedestrian behaviour? A global comparison of crossing events in generated and real dashcam videos"
 description: "AI models that perceive and predict pedestrian–vehicle interactions are developed on data from a few locations, yet video generators are proposed as a source…"
 authors: Bazilinskyy, P., Ahmed, T.*, Alam, M. S., Zhang, L., Wang, Z.
 pdf: bazilinskyy2027ai

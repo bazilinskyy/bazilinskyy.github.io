@@ -1,6 +1,6 @@
 ---
 layout: publication
-title: "What Pedestrians Lack Around the World: Auditing Street Infrastructure in Dashcam Video from 75 Cities with Vision-Language Models"
+title: "What pedestrians lack around the world: Auditing street infrastructure in dashcam video from 75 cities with vision-language models"
 description: "Pedestrians account for almost a quarter of road deaths worldwide, and much of their risk follows from missing footways, crossings and lighting. Auditing…"
 authors: Alam, M. S., Rouchitsas, A., Bazilinskyy, P.
 pdf: alam2027pedestrians
