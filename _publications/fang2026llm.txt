@@ -1,5 +1,6 @@
 @techreport{fang2026llm,
   title={LLM-assisted systematic review of inaccurate mental models for driving automation systems: Constructs, KPIs and measurements},
   author={Fang, Ying and Bazilinskyy, Pavlo and Martens, Marieke H.},
-  year={2026}
+  year={2026},
+  doi={10.2139/ssrn.7353844}
 }

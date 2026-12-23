@@ -8,7 +8,7 @@ image: fang2026llm.jpg
 display: Submitted for publication
 year: 2026
 # year: 2026
-# doi: 
+doi: 10.2139/ssrn.7353844
 code: https://github.com/FayeFang-creator/llm-expert-interview
 suppmat: https://www.dropbox.com/scl/fo/0r709awp695257vv1pqxv/AGiCYHhnxRTX1-XlD32ENFw?rlkey=b9wt27mm1p7ucx3sx90a4blc6&st=xd5j5rfu
 tags: [preprint, interview, automated-driving, artificial-intelligence]

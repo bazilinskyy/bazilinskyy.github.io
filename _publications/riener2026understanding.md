@@ -7,7 +7,7 @@ pdf: riener2026understanding
 image: riener2026understanding.jpg
 display: Adjunct Proceedings of the 18th International Conference on Automotive User Interfaces and Interactive Vehicular Applications (AutoUI). Gothenburg, Sweden
 year: 2026
-# doi: 
+doi: 10.1145/3828158.3834788
 tags: [conference, workshop, automated-driving, passenger]
 # code: 
 # suppmat: 

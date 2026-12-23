@@ -2,6 +2,7 @@
 title: "Education"
 layout: gridlay
 sitemap: false
+noindex: true
 permalink: /education_status/
 status: true
 ---
