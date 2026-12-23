@@ -10,7 +10,9 @@ permalink: /
 code {padding: 6px 8px; font-size: 90%;}
 </style>
 
-Welcome to my personal homepage! I am currently working as an assistant professor in the [Computational Design Systems]( https://www.tue.nl/en/research/research-groups/computational-design-systems) cluster of the department of [Industrial Design](https://www.tue.nl/en/our-university/departments/industrial-design/) of [TU Eindhoven](https://www.tue.nl). My focus is on AI-driven interaction between automated vehicles, people inside of automated vehicles and other road users.
+# Welcome to my personal homepage!
+
+I am currently working as an assistant professor in the [Computational Design Systems]( https://www.tue.nl/en/research/research-groups/computational-design-systems) cluster of the department of [Industrial Design](https://www.tue.nl/en/our-university/departments/industrial-design/) of [TU Eindhoven](https://www.tue.nl). My focus is on AI-driven interaction between automated vehicles, people inside of automated vehicles and other road users.
 
 During 2018-2022 I was postdoctoral researcher in the [Human-Robot Interaction](https://www.tudelft.nl/me/over/afdelingen/cognitive-robotics-cor/research/human-robot-interaction) group at the department of [Cognitive Robotics](https://www.tudelft.nl/me/over/afdelingen/cognitive-robotics-cor) of [TU Delft](https://www.tudelft.nl). My focus was on Human Factors of communication between automated vehicles and vulnerable road users (pedestrians, cyclists). I am a big advocate of open science (hence this website hosted on GitHub) and I volunteered as a [data champion](https://openworking.wordpress.com/2019/08/19/switch-gear-drive-the-uptake-of-open-science-within-your-research-team) of the ME faculty of TU Delft. I joined TU Delft in August 2014 to work within the HFAuto project as a Marie Curie Fellow. During my PhD, I aimed to develop a human-machine interface for highly automated driving, focusing on the auditory modality. I defended [my PhD](/p/bazilinskyy2018auditoryinterface) in December 2018.
 

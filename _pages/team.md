@@ -2,6 +2,7 @@
 title: "Team"
 description: "Research team and open positions for PhD students, postdocs and master students at TU Eindhoven."
 layout: gridlay
+image: /images/previews/team.jpg
 permalink: /team/
 ---
 

@@ -2,6 +2,7 @@
 title: "Research"
 description: "Research on multi-user communication in traffic, external HMIs, crowdsourced road-user behaviour and auditory interfaces for automated driving."
 layout: gridlay
+image: /images/previews/research.jpg
 permalink: /research/
 ---
 

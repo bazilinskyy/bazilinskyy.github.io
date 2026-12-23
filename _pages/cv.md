@@ -2,6 +2,7 @@
 title: "CV"
 description: "Curriculum vitae of Pavlo Bazilinskyy: positions, grants, awards, teaching, supervision, talks and conference service."
 layout: gridlay
+image: /images/previews/cv.jpg
 permalink: /cv/
 ---
 

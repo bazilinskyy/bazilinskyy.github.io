@@ -2,6 +2,7 @@
 title: "Education"
 description: "Courses taught at TU Eindhoven and supervised PhD, MSc, BSc and internship projects."
 layout: gridlay
+image: /images/previews/education.jpg
 permalink: /education/
 status: false
 ---

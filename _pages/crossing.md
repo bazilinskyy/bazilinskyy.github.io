@@ -2,6 +2,7 @@
 title: "Would you cross?"
 description: "Try a two-minute version of a crowdsourced experiment on how automated cars should communicate with pedestrians, and compare yourself with 1,434 participants."
 layout: gridlay
+image: /images/previews/crossing.jpg
 permalink: /crossing/
 ---
 
