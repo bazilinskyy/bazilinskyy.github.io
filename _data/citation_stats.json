@@ -1,7 +1,7 @@
 {
-  "total": 2184,
+  "total": 2187,
   "h_index": 24,
-  "i10_index": 36,
+  "i10_index": 37,
   "openalex": "A5068886540",
   "years": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "year": 2026,
-      "count": 409
+      "count": 412
     }
   ]
 }
