@@ -11,11 +11,11 @@
   {
     "name": "crowd-dataset/crowd",
     "url": "https://github.com/crowd-dataset/crowd",
-    "description": "This repository contains code that extracts YouTube videos based on a mapping.csv file and performs object detection using YOLOv11. The primary objective of this work is to evaluate pedestrian behaviour in a cross-country or cross-cultural context using freely available YouTube videos.",
+    "description": "A global dataset of continuous urban dashcam driving from YouTube, cut into segments per city, with YOLO detections and tracks of pedestrians and vehicles.",
     "language": "PostScript",
     "stars": 17,
     "forks": 4,
-    "pushed": "2026-12-24"
+    "pushed": "2026-12-25"
   },
   {
     "name": "multiped",
