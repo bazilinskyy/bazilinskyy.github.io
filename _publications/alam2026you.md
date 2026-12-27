@@ -5,7 +5,7 @@ description: "Pedestrians often wait at the kerb next to others, but most resear
 authors: Alam, M. S., Dey, D., Martens, M. H., Bazilinskyy, P.
 pdf: alam2026you
 image: alam2026you.jpg
-display: Journal of Transportation Safety & Security
+display: Journal of Transportation Safety & Security, 1–33
 year: 2026
 doi: 10.1080/19439962.2026.2777426
 tags: [journal, ehmi, pedestrian, virtual-reality, simulator, lab]
