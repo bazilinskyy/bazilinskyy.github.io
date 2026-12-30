@@ -223,7 +223,7 @@
     "country": "The Netherlands",
     "lat": 51.441,
     "lon": 5.478,
-    "works": 32,
+    "works": 34,
     "people": [
       {
         "name": "Christian P. Janssen",
@@ -268,6 +268,10 @@
       {
         "name": "Miguel Bruns",
         "url": "https://orcid.org/0000-0002-9172-0323"
+      },
+      {
+        "name": "Regina Bernhaupt",
+        "url": "https://orcid.org/0000-0003-3522-5990"
       },
       {
         "name": "Ruolin Gao",
